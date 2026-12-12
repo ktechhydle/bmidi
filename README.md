@@ -11,7 +11,7 @@ bmidi is not available as a full Blender addon (for now), so creating a clone of
 Clone this repository into the desired folder with:
 
 ```sh
-git clone https://github.com/Hydle-Research-Group/bmidi.git
+git clone https://github.com/ktechhydle/bmidi.git
 ```
 
 ### 2. Install The Python Requirements
@@ -68,7 +68,7 @@ bmidi's node editor contains various node types to animate MIDI data.
 
 `Frame Collection` nodes allow you to describe a set of frames that occur during certain triggers (e.g., when a note starts) 
 
-These frames act either on a specific object, or a _target prefix_, where target prefixes are in the format `[prefix][note number]`. For example, an object might be named `Drum60`, so it's prefix would be `Drum` and bmidi would append `[note number]` to the end. 
+These frames act either on a specific object, or a *target prefix*, where target prefixes are in the format `[prefix][note number]`. For example, an object might be named `Drum60`, so it's prefix would be `Drum` and bmidi would append `[note number]` to the end. 
 
 ### Action Copier Node
 

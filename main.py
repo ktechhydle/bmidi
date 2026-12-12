@@ -23,7 +23,7 @@ initialize()
 
 bl_info = {
     "name": "bmidi",
-    "author": "Hydle Research Group",
+    "author": "Keller Hydle",
     "version": (0, 1, 0),
     "blender": (5, 0, 0),
     "location": "3D Viewport > Sidebar > bmidi",
